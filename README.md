@@ -65,7 +65,7 @@ Thumbnail art border designing creds to [KiyoshiTheDevil](https://github.com/Kiy
 **From this repo:** in Better Lyrics, choose *Install from URL* and paste:
 
 ```
-[https://github.com/VincentPardy/Material-3-Expressive-Plus]
+https://github.com/VincentPardy/Material-3-Expressive-Plus
 ```
 
 ### 2. Install the userscript (optional but recommended)
