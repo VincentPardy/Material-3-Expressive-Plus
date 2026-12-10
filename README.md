@@ -1,6 +1,7 @@
 # Material-3-Expressive-Plus
 A Material 3-inspired, highly thought out and advanced theme for Better Lyrics on YouTube Music.
 A full **Material 3 Expressive** restyle of YouTube Music for [Better Lyrics](https://better-lyrics.boidu.dev/), with album-art colours, spring-animated shapes, huge fullscreen lyrics and a karaoke mode.
+-This is VERY early and has some performance issues and the lyrics animations ARE very flickery - sorry about that!
 
 ![Preview](images/Image1.png)
 
@@ -58,18 +59,18 @@ A full **Material 3 Expressive** restyle of YouTube Music for [Better Lyrics](ht
 
 ### 1. Install the theme
 
-**From the Better Lyrics theme store:** open the Better Lyrics options, go to Themes, search for **Material You Karaoke** and click install.
+**From the Better Lyrics theme store:** open the Better Lyrics options, go to Themes, search for **Material You Plus** and click install.
 
 **From this repo:** in Better Lyrics, choose *Install from URL* and paste:
 
 ```
-https://github.com/VincentPardy/REPO-NAME
+[https://github.com/VincentPardy/Material-3-Expressive-Plus]
 ```
 
 ### 2. Install the userscript (optional but recommended)
 
-1. Install a userscript manager.
-2. Install the script from: `LINK-TO-USERSCRIPT`
+1. Install a userscript manager. (like Tamper Monkey)
+2. Install the script from: (https://github.com/VincentPardy/UserScript-for-M3P)
 3. Reload YouTube Music.
 
 ---
