@@ -6,6 +6,7 @@ A full **Material 3 Expressive** restyle of YouTube Music for [Better Lyrics](ht
 ![Preview](images/Image1.png)
 
 ![Fullscreen lyrics](images/Image2.png)
+Image creds to [KiyoshiTheDevil](https://github.com/KiyoshiTheDevil)
 
 > **Heads up:** the CSS works on its own, but several features need the companion userscript (see [Requirements](#requirements)). Without it you still get the restyle, just not the dynamic colours, karaoke mode, lyrics pill or now-playing card.
 
