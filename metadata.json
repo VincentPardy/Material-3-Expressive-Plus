@@ -5,7 +5,7 @@
   "creators": ["VincentPardy"],
   "minVersion": "3.0.2.2",
   "hasShaders": false,
-  "version": "0.3.0",
+  "version": "0.3.01",
   "tags": ["dark", "material", "animated", "karaoke"],
   "images": ["Image1.png", "Image2.png"]
 }
