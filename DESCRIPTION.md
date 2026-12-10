@@ -1,4 +1,4 @@
-# Material-3-Expressive-Plus
+# Material-3-Expressive-Plus.
 A Material 3-inspired, highly thought out and advanced theme for Better Lyrics on YouTube Music.
 A full **Material 3 Expressive** restyle of YouTube Music for [Better Lyrics](https://better-lyrics.boidu.dev/), with album-art colours, spring-animated shapes, huge fullscreen lyrics and a karaoke mode.
 -This is VERY early and has some performance issues and the lyrics animations ARE very flickery - sorry about that!
