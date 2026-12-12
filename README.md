@@ -107,7 +107,3 @@ Lyric weight, width, roundness and word pulse can also be changed live from the 
 Made by [VincentPardy](https://github.com/VincentPardy). Design language by Google's Material 3 Expressive. Lyrics by [Better Lyrics](https://better-lyrics.boidu.dev/).
 
 Issues and suggestions welcome: please open an issue on this repo.
-
-## License
-
-Add a licence here (for example MIT) if you want others to reuse or remix the theme.
