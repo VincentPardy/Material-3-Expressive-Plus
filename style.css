@@ -1,3 +1,5 @@
+/* Material 3 Expressive Plus, a marketplace theme by VincentPardy */
+
 /* YouTube Music, Material 3 Expressive
    PLEASE customize as much as you want, this is fully annotated with what everything does, values that changw what it does
    and how to alter it to YOUR liking!
@@ -912,9 +914,22 @@ ytmusic-player-bar #progress-bar :is(#sliderBar, #progressContainer, #primaryPro
 ytmusic-player-bar #volume-slider { --paper-slider-height: 4px; }
 ytmusic-player-expanding-menu { background: var(--md-surface-high) !important; border-radius: var(--md-r-xl) !important; box-shadow: none; }
 
-/* glide between ytm's 1s progress updates, but not while seeking */
-ytmusic-player-bar #progress-bar :is(#primaryProgress, #sliderKnob) {
-  transition: transform 1000ms linear, left 1000ms linear !important;
+/* baseline: smooth glide with no script. the fill is a transform, the knob is `left` */
+ytmusic-player-bar #progress-bar #primaryProgress {
+  transition: transform 1000ms linear !important;
+}
+ytmusic-player-bar #progress-bar #sliderKnob {
+  transition: left 1000ms linear !important;
+  contain: layout style;            /* keeps the per-frame layout inside the knob */
+}
+ytmusic-player-bar #progress-bar:is(:active, [dragging], [pressed]) :is(#primaryProgress, #sliderKnob) {
+  transition: none !important;
+}
+
+/* upgrade: only while the script is driving the knob with translate */
+html[data-ytmt-knob] ytmusic-player-bar #progress-bar #sliderKnob {
+  left: 0 !important;
+  transition: none !important;
 }
 ytmusic-player-bar #progress-bar:is(:active, [dragging], [pressed]) :is(#primaryProgress, #sliderKnob) {
   transition: none !important;
@@ -3098,10 +3113,11 @@ ytmusic-app-layout[player-fullscreened] .blyrics--line * {
 }
 */
 
+/*
 ytmusic-app-layout[player-fullscreened] .blyrics--line,
 ytmusic-app-layout:not([player-fullscreened]) .blyrics--line {
   contain: layout style;
-}
+}/*
 
 /* karaoke: artwork becomes an 80px corner thumbnail */
 html:is([data-ytm-idle], [data-ytmt-hold]) ytmusic-app-layout[player-fullscreened] ytmusic-player {
@@ -3472,7 +3488,7 @@ ytmusic-app ytmusic-player-bar[shuffle-on] yt-icon-button.shuffle yt-icon::after
   rotate: 15deg;
 }
 
-ytmusic-app-layout[player-fullscreened] { --pulse-comp: 0.02; }  /* wdth units given back per weight unit, tune by eye */
+ytmusic-app-layout[player-fullscreened] { --pulse-comp: var(--ytmt-pulse-comp, 0.02); }  /* wdth units given back per weight unit, tune by eye  (uses script ver now with css fallback )*/
 
 ytmusic-app-layout[player-fullscreened] .blyrics--line .blyrics--word {
   font-stretch: calc((var(--lws) - var(--pa) * var(--pulse-comp)) * 1%) !important;
@@ -3488,5 +3504,3 @@ ytmusic-player-bar #progress-bar { contain: layout style; }
 html:is([data-ytm-idle], [data-ytmt-hold]) ytmusic-player-bar #progress-bar :is(#primaryProgress, #sliderKnob) {
   transition: none !important;
 }
-
-
