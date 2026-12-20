@@ -1,5 +1,8 @@
 [![Installs](https://img.shields.io/endpoint?url=https://better-lyrics-themes-api.boidu.dev/api/badge/ytm-m3-expressive-plus)](https://github.com/VincentPardy/Material-3-Expressive-Plus) 
  [![Rating](https://img.shields.io/endpoint?url=https://better-lyrics-themes-api.boidu.dev/api/badge/ytm-m3-expressive-plus/rating)](https://github.com/VincentPardy/Material-3-Expressive-Plus)
+
+ thanks so much for the installs and ratings guys oml 😭
+ 
 # Material-3-Expressive-Plus
 A Material 3-inspired, highly thought out and advanced theme for Better Lyrics on YouTube Music.
 A full **Material 3 Expressive** restyle of YouTube Music for [Better Lyrics](https://better-lyrics.boidu.dev/), with album-art colours, spring-animated shapes, huge fullscreen lyrics and a karaoke mode.
